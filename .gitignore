@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+drone_env/
+venv/
+
+# YOLO weights (large, auto-downloaded on first run)
+*.pt
+
+# OS junk
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
